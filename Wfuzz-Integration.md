@@ -8,5 +8,7 @@
     2. Run the installer with administrator privileges.
     3. Install PycURL.
 3. Open a command prompt window with administrator privileges.
-4. Enter `pip install wfuzz`.
+4. Enter `pip install wfuzz`.  
+5. Add Wfuzz to your system path.  
+  
 If you successfully get the welcome prompt when you enter `wfuzz` in the terminal, Wfuzz is successfully installed.

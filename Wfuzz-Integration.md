@@ -8,7 +8,8 @@
     2. Run the installer with administrator privileges.
     3. Install PycURL.
 3. Open a command prompt window with administrator privileges.
-4. Enter `pip install wfuzz`.  
-5. Add Wfuzz to your system path.  
+4. Enter `pip install colorama`
+5. Enter `pip install wfuzz`.  
+5. Add Wfuzz to your system path (add the location of the wfuzz executable to your system path).  
   
 If you successfully get the welcome prompt when you enter `wfuzz` in the terminal, Wfuzz is successfully installed.

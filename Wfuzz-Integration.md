@@ -1,4 +1,6 @@
 # Wfuzz Integration:  
+
+Tutorial Video: https://youtu.be/ZldxgvOrsDE
   
 ## Installation:  
 1. Download and install Python 3.8. This will **NOT** work with Python 3.9.  
